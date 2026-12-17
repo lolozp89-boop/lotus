@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lotus — студия массажа</title>
+<meta name="description" content="Студия массажа Lotus в Хомутово. Оздоровительный массаж, коррекция фигуры, лимфодренажный массаж и массаж лица.">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #faf9f5;
+    color: #41483e;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ШАПКА */
+
+header {
+    background: #faf9f5;
+    padding: 18px 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid #e5e4db;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 32px;
+    letter-spacing: 5px;
+    color: #63765c;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    font-size: 16px;
+    color: #535b50;
+}
+
+nav a:hover {
+    color: #a18b69;
+}
+
+/* ГЛАВНЫЙ ЭКРАН */
+
+.hero {
+    min-height: 540px;
+    display: flex;
+    align-items: center;
+    color: white;
+    background:
+        linear-gradient(90deg, rgba(25,35,27,.78), rgba(25,35,27,.18)),
+        url("photo_2026-12-17_23-38-08.jpg") center/cover;
+}
+
+.hero-content {
+    max-width: 650px;
+    padding: 80px 0;
+}
+
+.eyebrow {
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    font-size: 15px;
+    color: #e5d9c4;
+    margin-bottom: 12px;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(55px, 8vw, 85px);
+    font-weight: normal;
+    line-height: 1.15;
+}
+
+.hero p {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    margin: 15px 0 30px;
+}
+
+.button {
+    display: inline-block;
+    background: #9b8969;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 3px;
+    font-size: 17px;
+    transition: .3s;
+}
+
+.button:hover {
+    background: #78684d;
+}
+
+/* ОБЩИЕ ЗАГОЛОВКИ */
+
+section {
+    padding: 75px 0;
+}
+
+.section-title {
+    font-family: Georgia, serif;
+    font-size: clamp(35px, 5vw, 48px);
+    font-weight: normal;
+    color: #586b52;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.section-intro {
+    text-align: center;
+    color: #70766b;
+    max-width: 800px;
+    margin: 0 auto 40px;
+    font-size: 19px;
+}
+
+/* О СТУДИИ */
+
+.about-layout {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.about-layout img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.about-text h2 {
+    font-family: Georgia, serif;
+    font-size: 39px;
+    font-weight: normal;
+    color: #586b52;
+    margin-bottom: 18px;
+}
+
+.about-text p {
+    font-size: 19px;
+    margin-bottom: 15px;
+    color: #62695e;
+}
+
+/* ПРЕИМУЩЕСТВА */
+
+.advantages {
+    background: #e9ece3;
+}
+
+.advantage-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.advantage-card {
+    background: #faf9f5;
+    padding: 30px 25px;
+    text-align: center;
+    border-radius: 4px;
+}
+
+.number {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    color: #9aa58d;
+}
+
+.advantage-card h3 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: normal;
+    color: #586b52;
+    margin: 10px 0;
+}
+
+.advantage-card p {
+    color: #70766b;
+    font-size: 17px;
+}
+
+/* УСЛУГИ */
+
+.services {
+    background: #faf9f5;
+}
+
+.service-list {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+}
+
+.service-item {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 30px;
+    align-items: center;
+    background: #eeefe8;
+    padding: 20px;
+    border-radius: 4px;
+}
+
+.service-item img {
+    width: 100%;
+    height: 205px;
+    object-fit: cover;
+    border-radius: 3px;
+}.service-text h3 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: normal;
+    color: #586b52;
+    margin-bottom: 10px;
+}
+
+.service-text p {
+    font-size: 18px;
+    color: #62695e;
+}
+
+/* АТМОСФЕРА */
+
+.atmosphere {
+    background: #e9ece3;
+}
+
+.atmosphere-layout {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.atmosphere-layout img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.atmosphere-text h2 {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    font-weight: normal;
+    color: #586b52;
+    margin-bottom: 15px;
+}
+
+.atmosphere-text p {
+    font-size: 19px;
+    color: #62695e;
+}
+
+/* ГАЛЕРЕЯ */
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 4px;
+    transition: .3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.025);
+}
+
+/* КОНТАКТЫ */
+
+.contact {
+    background: #53664f;
+    color: white;
+    text-align: center;
+}
+
+.contact .section-title {
+    color: white;
+}
+
+.contact .section-intro {
+    color: #e1e5db;
+}
+
+.contact-info {
+    font-size: 20px;
+    margin: 12px 0;
+}
+
+.contact-info a {
+    color: #f0dfbd;
+}
+
+.contact .button {
+    margin-top: 22px;
+    background: #b49b73;
+}
+
+/* ПОДВАЛ */
+
+footer {
+    background: #354437;
+    color: #e0e4dc;
+    text-align: center;
+    padding: 25px 15px;
+    font-family: Georgia, serif;
+    font-size: 18px;
+}
+
+/* АДАПТАЦИЯ ДЛЯ ТЕЛЕФОНА */
+
+@media (max-width: 800px) {
+    .header-inner {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 10px 16px;
+    }
+
+    .hero {
+        min-height: 470px;
+    }
+
+    .hero p {
+        font-size: 22px;
+    }
+
+    section {
+        padding: 55px 0;
+    }
+
+    .about-layout,
+    .atmosphere-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .about-layout img {
+        height: 260px;
+    }
+
+    .about-text h2,
+    .atmosphere-text h2 {
+        font-size: 32px;
+    }
+
+    .advantage-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .service-item {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .service-item img {
+        height: 230px;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .gallery img {
+        height: 180px;
+    }
+
+    .section-intro {
+        font-size: 17px;
+    }
+}
+
+@media (max-width: 450px) {
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery img {
+        height: 230px;
+    }
+
+    .service-text h3 {
+        font-size: 25px;
+    }
+
+    .service-text p,
+    .about-text p {
+        font-size: 17px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container header-inner">
+        <div class="logo">LOTUS</div>
+
+        <nav>
+            <a href="#about">О студии</a>
+            <a href="#advantages">Преимущества</a>
+            <a href="#services">Массажи</a>
+            <a href="#gallery">Фотографии</a>
+            <a href="#contacts">Запись</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+<!-- ГЛАВНЫЙ ЭКРАН -->
+
+<section class="hero">
+    <div class="container hero-content">
+        <div class="eyebrow">Студия массажа</div>
+        <h1>Lotus</h1>
+        <p>Прикосновение, которое возвращает лёгкость</p>
+        <a class="button" href="#contacts">Записаться на сеанс</a>
+    </div>
+</section>
+
+<!-- О СТУДИИ -->
+
+<section id="about">
+    <div class="container about-layout">
+
+        <img
+            src="photo_2026-12-17_23-38-40.jpg"
+            alt="Интерьер студии Lotus"
+        >
+
+        <div class="about-text">
+            <h2>Добро пожаловать в Lotus</h2>
+
+            <p>
+                «Lotus» — это камерная студия массажа,
+                где о вашем теле заботятся профессионалы.
+            </p><p>
+                Мы объединили медицинские знания,
+                бережные техники и атмосферу полного покоя,
+                чтобы каждый сеанс приносил не только пользу,
+                но и глубокое расслабление.
+            </p>
+
+            <p>
+                Здесь можно отвлечься от повседневной суеты,
+                уделить время себе и почувствовать заботу
+                о своём теле.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ПРЕИМУЩЕСТВА -->
+
+<section class="advantages" id="advantages">
+    <div class="container">
+
+        <h2 class="section-title">Почему выбирают Lotus</h2>
+
+        <p class="section-intro">
+            Внимание к каждому человеку, профессиональный подход
+            и комфортная атмосфера.
+        </p>
+
+        <div class="advantage-grid">
+
+            <div class="advantage-card">
+                <div class="number">01</div>
+                <h3>Профессионалы с опытом</h3>
+                <p>
+                    В студии работают мастера с медицинским
+                    образованием и многолетней практикой.
+                    Мы регулярно повышаем квалификацию
+                    и осваиваем новые методы.
+                </p>
+            </div>
+
+            <div class="advantage-card">
+                <div class="number">02</div>
+                <h3>Индивидуальный подход</h3>
+                <p>
+                    Каждый сеанс мы подбираем под ваше состояние
+                    и запрос. Никаких шаблонов, только бережная
+                    работа с телом.
+                </p>
+            </div>
+
+            <div class="advantage-card">
+                <div class="number">03</div>
+                <h3>Безопасность и комфорт</h3>
+                <p>
+                    Приватные кабинеты, одноразовые расходные
+                    материалы, стерильные инструменты и атмосфера,
+                    в которой можно по-настоящему выдохнуть.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- МАССАЖИ И УСЛУГИ -->
+
+<section class="services" id="services">
+    <div class="container">
+
+        <h2 class="section-title">Наши массажи</h2>
+
+        <p class="section-intro">
+            Разные техники массажа помогают решать разные задачи:
+            от расслабления после напряжённого дня
+            до ухода за телом и лицом.
+        </p>
+
+        <div class="service-list">
+
+            <div class="service-item">
+                <img
+                    src="photo_2026-12-18_00-46-53.jpg"
+                    alt="Оздоровительный массаж"
+                >
+
+                <div class="service-text">
+                    <h3>Оздоровительный массаж</h3>
+                    <p>
+                        Классический массаж, направленный на снятие
+                        мышечного напряжения, улучшение кровообращения
+                        и восстановление ощущения лёгкости.
+                        Подходит для расслабления после физических
+                        нагрузок и повседневного напряжения.
+                    </p>
+                </div>
+            </div>
+
+            <div class="service-item">
+                <img
+                    src="photo_2026-12-18_00-47-11.jpg"
+                    alt="Коррекция фигуры"
+                >
+
+                <div class="service-text">
+                    <h3>Коррекция фигуры</h3>
+                    <p>
+                        Комплексный подход к уходу за телом.
+                        Массажные и лимфодренажные техники помогают
+                        работать с контурами тела, отёчностью
+                        и тонусом кожи. Программа подбирается
+                        индивидуально.
+                    </p>
+                </div>
+            </div>
+
+            <div class="service-item">
+                <img
+                    src="photo_2026-12-18_00-47-16.jpg"
+                    alt="Лимфодренажный массаж"
+                ><div class="service-text">
+                    <h3>Лимфодренажный массаж</h3>
+                    <p>
+                        Бережная техника массажа, направленная
+                        на уменьшение отёчности и улучшение ощущения
+                        лёгкости в теле. Помогает почувствовать
+                        свежесть и комфорт.
+                    </p>
+                </div>
+            </div>
+
+            <div class="service-item">
+                <img
+                    src="photo_2026-12-18_00-47-25.jpg"
+                    alt="Глубокотканный массаж лица"
+                >
+
+                <div class="service-text">
+                    <h3>Глубокотканный массаж лица</h3>
+                    <p>
+                        Работа с глубокими слоями тканей лица.
+                        Техника направлена на расслабление мышечных
+                        зажимов, улучшение микроциркуляции
+                        и свежий, отдохнувший вид кожи.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- АТМОСФЕРА -->
+
+<section class="atmosphere">
+    <div class="container atmosphere-layout">
+
+        <div class="atmosphere-text">
+            <h2>Атмосфера Lotus</h2>
+
+            <p>
+                Приглушённый свет, спокойная музыка,
+                ароматерапия и тишина — всё для того,
+                чтобы вы могли отключиться от суеты
+                и посвятить время себе.
+            </p>
+
+            <p>
+                Уютная обстановка и внимательное отношение
+                помогают сделать каждый визит временем
+                отдыха и заботы о себе.
+            </p>
+        </div>
+
+        <img
+            src="photo_2026-12-18_00-47-40.jpg"
+            alt="Атмосфера студии Lotus"
+        >
+
+    </div>
+</section>
+
+<!-- ФОТОГАЛЕРЕЯ -->
+
+<section id="gallery">
+    <div class="container">
+
+        <h2 class="section-title">Наша студия</h2>
+
+        <p class="section-intro">
+            Посмотрите, как выглядит пространство Lotus.
+        </p>
+
+        <div class="gallery">
+
+            <img src="photo_2026-12-17_23-38-52.jpg" alt="Студия Lotus">
+
+            <img src="photo_2026-12-18_00-47-46.jpg" alt="Студия Lotus">
+
+            <img src="photo_2026-12-18_00-47-52.jpg" alt="Студия Lotus">
+
+            <img src="photo_2026-12-18_00-48-03.jpg" alt="Студия Lotus">
+
+            <img src="photo_2026-12-18_00-48-18.jpg" alt="Студия Lotus">
+
+            <img src="photo_2026-12-18_00-48-23.jpg" alt="Студия Lotus">
+
+            <img src="photo_2026-12-17_23-38-08.jpg" alt="Студия Lotus">
+
+            <img src="photo_2026-12-17_23-38-40.jpg" alt="Студия Lotus">
+
+            <img src="photo_2026-12-18_00-46-53.jpg" alt="Студия Lotus">
+
+        </div>
+    </div>
+</section>
+
+<!-- КОНТАКТЫ -->
+
+<section class="contact" id="contacts">
+    <div class="container">
+
+        <h2 class="section-title">Запишитесь на сеанс</h2>
+
+        <p class="section-intro">
+            Подарите себе час заботы.
+            Мы будем рады видеть вас в студии Lotus.
+        </p>
+
+        <div class="contact-info">
+            Адрес: с. Хомутово, ул. Янтарная, 6
+        </div>
+
+        <div class="contact-info">
+            Телефон:
+            <a href="tel:89500687002">8 950 068-70-02</a>
+        </div>
+
+        <p>
+            Пишите в личные сообщения —
+            подберём удобное время и программу.
+        </p>
+
+        <a class="button" href="tel:89500687002">
+            Позвонить и записаться
+        </a>
+
+    </div>
+</section>
+
+</main>
+
+<footer>
+    «Lotus» — там, где начинается спокойствие.
+</footer>
+
+</body>
+</html>
